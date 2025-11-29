@@ -1,0 +1,13 @@
+{
+  "name": "cosmic-embrace-animation",
+  "version": "1.0.0",
+  "description": "Animación 4K de partículas cósmicas convergiendo en un abrazo",
+  "type": "module",
+  "scripts": {
+    "dev": "npx http-server -p 8080 -c-1 -o",
+    "start": "npx http-server -p 8080 -c-1 -o"
+  },
+  "keywords": ["animation", "particles", "threejs", "cosmic", "vfx"],
+  "author": "J",
+  "license": "MIT"
+}
