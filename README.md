@@ -1,6 +1,5 @@
 # 🌌 Cosmic Embrace Animation
 
-Animación 4K de alta calidad con miles de partículas cósmicas que convergen para formar la silueta de dos personas abrazándose.
 
 ## ✨ Características
 
